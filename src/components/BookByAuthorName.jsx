@@ -1,6 +1,6 @@
 import useFetch from "../useFetch";
 const BookByAuthorName =({author}) =>{
-    const {data,loading,error} = useFetch(`http://localhost:3000/books/author/${author}`);
+    const {data,loading,error} = useFetch(`https://book-management-kappa-olive.vercel.app/books/author/${author}`);
     console.log(data);
     
   if (error) return <p>{error}</p>;
